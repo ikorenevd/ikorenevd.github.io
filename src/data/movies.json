@@ -178,5 +178,41 @@
     "status": "watched",
     "added_at": "2026-11-24T21:46:48.809Z",
     "completed_at": "2026-11-24T21:46:48.809Z"
+  },
+  {
+    "type": "movie",
+    "title_ru": "",
+    "title_original": "You Can See Everything",
+    "year": 2026,
+    "status": "watched",
+    "added_at": "2026-11-29T13:39:25.074Z",
+    "completed_at": "2026-11-29T13:39:25.074Z"
+  },
+  {
+    "type": "movie",
+    "title_ru": "",
+    "title_original": "The Big Short",
+    "year": 2015,
+    "status": "watched",
+    "added_at": "2026-11-29T13:39:36.957Z",
+    "completed_at": "2026-11-29T13:39:36.957Z"
+  },
+  {
+    "type": "movie",
+    "title_ru": "",
+    "title_original": "Resident Evil",
+    "year": 2026,
+    "status": "watched",
+    "added_at": "2026-12-02T09:41:54.433Z",
+    "completed_at": "2026-12-02T09:41:54.433Z"
+  },
+  {
+    "type": "movie",
+    "title_ru": "",
+    "title_original": "Evolution",
+    "year": 2026,
+    "status": "watched",
+    "added_at": "2026-12-02T09:42:14.147Z",
+    "completed_at": "2026-12-02T09:42:14.147Z"
   }
 ]
