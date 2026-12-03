@@ -1692,5 +1692,15 @@
     "recurrence": null,
     "id": "7847e64b-b150-44fa-8e8b-531b3cf9941d",
     "created_at": "2026-12-02T14:28:42+03:00"
+  },
+  {
+    "title": "Врач.",
+    "start": "2026-12-04T12:00:00.000Z",
+    "end": "2026-12-04T13:00:00.000Z",
+    "all_day": false,
+    "notes": "",
+    "recurrence": null,
+    "id": "ded85cd5-6620-4a64-a299-1adf2a60cdfc",
+    "created_at": "2026-12-02T16:34:19+03:00"
   }
 ]
