@@ -11,7 +11,7 @@ function toast(message){$("toast").textContent=message;$("toast").hidden=false;c
 async function api(path,options={}) {
   const method=(options.method||"GET").toUpperCase();
   if(!canEdit && method!=="GET") throw Error("Редактирование доступно только локально");
-  if(!canEdit && !["movies","series","books","events","tasks","french"].includes(path)) throw Error("Неизвестный каталог");
+  if(!canEdit && !["movies","series","books","events","tasks"].includes(path)) throw Error("Неизвестный каталог");
   const url=canEdit?`/api/${path}`:`src/data/${path}.json`;
   const response=await fetch(url,{...options,cache:"no-store"});
   if (!response.ok) {

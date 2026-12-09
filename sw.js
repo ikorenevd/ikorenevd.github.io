@@ -2,14 +2,13 @@
 
 const ROOT = new URL("./", self.location.href);
 const PREFIX = `organizer:${ROOT.pathname}:`;
-const CACHE = `${PREFIX}v10`;
+const CACHE = `${PREFIX}v11`;
 const FILES = [
   "./", "index.html", "styles.css?v=calendar-2", "calendar.css?v=overdue-1",
-  "app.js?v=french-2", "calendar.js?v=overdue-1", "pwa.js?v=1",
-  "french.js?v=4", "french.css?v=4",
+  "app.js?v=organizer-1", "calendar.js?v=overdue-1", "pwa.js?v=1",
   "manifest.webmanifest", "icons/apple-touch-icon.png?v=3", "icons/icon-192.png?v=3", "icons/icon-512.png?v=3",
   "src/data/movies.json", "src/data/series.json", "src/data/books.json",
-  "src/data/events.json", "src/data/tasks.json", "src/data/french.json"
+  "src/data/events.json", "src/data/tasks.json"
 ];
 const allowedPaths = new Set(FILES.map(file => new URL(file, ROOT).pathname));
 
