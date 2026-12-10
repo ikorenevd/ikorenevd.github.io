@@ -1494,5 +1494,65 @@
     "recurrence": null,
     "id": "764aaf32-091d-4f78-91bc-5b28ab725a2c",
     "created_at": "2026-12-09T15:35:03+03:00"
+  },
+  {
+    "title": "Репетиторство. Константин.",
+    "start": "2026-12-16T17:20:00.000Z",
+    "end": "2026-12-16T18:20:00.000Z",
+    "all_day": false,
+    "notes": "",
+    "recurrence": null,
+    "id": "1c7ef0f8-bb61-4e25-85b9-ba8ccbbec7ae",
+    "created_at": "2026-12-10T00:11:29+03:00"
+  },
+  {
+    "title": "Кровь.",
+    "start": "2026-12-17T09:00:00.000Z",
+    "end": "2026-12-17T10:00:00.000Z",
+    "all_day": false,
+    "notes": "",
+    "recurrence": null,
+    "id": "8b9dc320-c5ec-4d07-9e23-a25efe10a72a",
+    "created_at": "2026-12-10T13:14:02+03:00"
+  },
+  {
+    "title": "Врач.",
+    "start": "2026-12-22T11:00:00.000Z",
+    "end": "2026-12-22T12:00:00.000Z",
+    "all_day": false,
+    "notes": "",
+    "recurrence": null,
+    "id": "70989d9b-879b-4f62-bd12-e584c0531f84",
+    "created_at": "2026-12-10T13:17:00+03:00"
+  },
+  {
+    "title": "Зачет. МатСтат.",
+    "start": "2026-12-21T14:00:00.000Z",
+    "end": "2026-12-21T17:00:00.000Z",
+    "all_day": false,
+    "notes": "",
+    "recurrence": null,
+    "id": "77ceca6b-d129-48ef-858e-a3598380765a",
+    "created_at": "2026-12-10T13:18:44+03:00"
+  },
+  {
+    "title": "МатСтат. Зачет.",
+    "start": "2026-12-24T10:00:00.000Z",
+    "end": "2026-12-24T13:00:00.000Z",
+    "all_day": false,
+    "notes": "",
+    "recurrence": null,
+    "id": "c59bd190-e07b-4b5a-a755-2a205b09475e",
+    "created_at": "2026-12-10T13:19:17+03:00"
+  },
+  {
+    "title": "МатСтат. Зачет.",
+    "start": "2026-12-28T06:00:00.000Z",
+    "end": "2026-12-28T09:00:00.000Z",
+    "all_day": false,
+    "notes": "",
+    "recurrence": null,
+    "id": "2d19beab-8e3b-4ed2-a05a-9f598f6c1ec3",
+    "created_at": "2026-12-10T13:19:38+03:00"
   }
 ]
