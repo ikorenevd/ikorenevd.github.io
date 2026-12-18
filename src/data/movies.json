@@ -223,5 +223,59 @@
     "status": "watched",
     "added_at": "2026-12-06T20:54:55.555Z",
     "completed_at": "2026-12-06T20:54:55.555Z"
+  },
+  {
+    "type": "movie",
+    "title_ru": "Рокки",
+    "title_original": "Rocky",
+    "year": 1976,
+    "status": "watched",
+    "added_at": "2026-12-18T16:47:20.616013+03:00",
+    "completed_at": "2026-12-18T16:47:20.616013+03:00"
+  },
+  {
+    "type": "movie",
+    "title_ru": "Рокки 2",
+    "title_original": "Rocky II",
+    "year": 1979,
+    "status": "watched",
+    "added_at": "2026-12-18T16:47:20.651409+03:00",
+    "completed_at": "2026-12-18T16:47:20.651409+03:00"
+  },
+  {
+    "type": "movie",
+    "title_ru": "Рокки 3",
+    "title_original": "Rocky III",
+    "year": 1982,
+    "status": "watched",
+    "added_at": "2026-12-18T16:47:20.684490+03:00",
+    "completed_at": "2026-12-18T16:47:20.684490+03:00"
+  },
+  {
+    "type": "movie",
+    "title_ru": "Рокки 4",
+    "title_original": "Rocky IV",
+    "year": 1985,
+    "status": "watched",
+    "added_at": "2026-12-18T16:47:20.716617+03:00",
+    "completed_at": "2026-12-18T16:47:20.716617+03:00"
+  },
+  {
+    "type": "movie",
+    "title_ru": "Рокки 5",
+    "title_original": "Rocky V",
+    "year": 1990,
+    "status": "watched",
+    "added_at": "2026-12-18T16:47:20.748814+03:00",
+    "completed_at": "2026-12-18T16:47:20.748814+03:00"
+  },
+  {
+    "type": "movie",
+    "title_ru": "Рокки Бальбоа",
+    "title_original": "Rocky Balboa",
+    "year": 2006,
+    "status": "watched",
+    "added_at": "2026-12-18T16:47:20.781622+03:00",
+    "completed_at": "2026-12-18T16:47:20.781622+03:00"
   }
 ]
